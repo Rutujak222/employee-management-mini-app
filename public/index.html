@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Management App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Assessment Submission</p>
+          <h1>Employee Management Mini Application</h1>
+          <p class="subtitle">
+            Register employees, validate inputs, manage records, and store data through backend APIs.
+          </p>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card form-card">
+          <div class="card-header">
+            <h2 id="formTitle">Add Employee</h2>
+            <p>All fields are mandatory.</p>
+          </div>
+
+          <form id="employeeForm" novalidate>
+            <input type="hidden" id="employeeId" />
+
+            <label>
+              <span>Employee Name</span>
+              <input type="text" id="name" placeholder="Enter full name" />
+              <small class="error" id="nameError"></small>
+            </label>
+
+            <label>
+              <span>Email</span>
+              <input type="email" id="email" placeholder="Enter email address" />
+              <small class="error" id="emailError"></small>
+            </label>
+
+            <label>
+              <span>Mobile Number</span>
+              <input type="text" id="mobile" placeholder="10-digit mobile number" maxlength="10" />
+              <small class="error" id="mobileError"></small>
+            </label>
+
+            <label>
+              <span>Department</span>
+              <input type="text" id="department" placeholder="Enter department" />
+              <small class="error" id="departmentError"></small>
+            </label>
+
+            <label>
+              <span>Salary</span>
+              <input type="number" id="salary" placeholder="Enter salary" min="1" />
+              <small class="error" id="salaryError"></small>
+            </label>
+
+            <div class="actions">
+              <button type="submit" id="submitButton">Save Employee</button>
+              <button type="button" id="cancelButton" class="secondary hidden">Cancel Edit</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="card table-card">
+          <div class="card-header">
+            <h2>Employee Records</h2>
+            <p id="statusMessage">Loading data...</p>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Mobile</th>
+                  <th>Department</th>
+                  <th>Salary</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="employeeTableBody">
+                <tr>
+                  <td colspan="6" class="empty">No employee records yet.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>

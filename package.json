@@ -1,0 +1,16 @@
+{
+  "name": "employee-management-mini-app",
+  "version": "1.0.0",
+  "description": "Employee management mini application for assessment submission.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "employee",
+    "management",
+    "assessment"
+  ],
+  "author": "",
+  "license": "MIT"
+}
