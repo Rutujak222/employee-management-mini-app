@@ -1,7 +1,5 @@
 # Employee Management Mini Application
 
-This is a full-stack employee management mini application built for a fresher-level assessment.
-
 ## Tech Stack
 
 - Frontend: HTML, CSS, JavaScript
